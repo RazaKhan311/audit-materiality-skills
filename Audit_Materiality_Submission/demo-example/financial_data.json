@@ -1,0 +1,14 @@
+{
+  "entity_name": "Tamam (Pvt) Ltd",
+  "year_end": "June 30, 2026",
+  "entity_type": "Private Company",
+  "pbt": 4500000,
+  "revenue": 45000000,
+  "assets": 33000000,
+  "gross_profit": 150000,
+  "equity": 200000,
+  "control_environment": "Weak",
+  "misstatement_history": "Few minor adjustments",
+  "first_year_audit": false,
+  "significant_areas_count": 6
+}

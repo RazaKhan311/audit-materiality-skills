@@ -1,0 +1,32 @@
+{
+  "overall_materiality": 225000,
+  "performance_materiality": 146000,
+  "triviality_threshold": 11000,
+  "percentage": {
+    "applied": 0.05,
+    "display": "5%",
+    "min": 0.03,
+    "max": 0.05
+  },
+  "display": "PKR 11,000",
+  "comparison": {
+    "vs_overall": "4.9%",
+    "vs_performance": "7.5%"
+  },
+  "isa_450_guidance": {
+    "paragraph": "ISA 450.A2",
+    "definition": "The auditor may designate an amount below which misstatements would be clearly trivial and would not need to be accumulated because the auditor expects that the accumulation of such amounts clearly would not have a material effect on the financial statements.",
+    "clarification": "\"Clearly trivial\" is not another expression for \"not material.\" Matters that are clearly trivial will be of a wholly different (smaller) order of magnitude than materiality determined in accordance with ISA 320, and will be matters that are clearly inconsequential, whether taken individually or in aggregate and whether judged by any criteria of size, nature or circumstances.",
+    "when_in_doubt": "When there is any uncertainty about whether one or more items are clearly trivial, the matter is considered not to be clearly trivial."
+  },
+  "usage_notes": [
+    "Misstatements below this threshold need not be accumulated in the summary of unadjusted differences",
+    "However, items below the threshold should still be accumulated if they:",
+    "  \u2022 Indicate a systemic error or control deficiency",
+    "  \u2022 Affect compliance with loan covenants",
+    "  \u2022 Affect regulatory capital requirements",
+    "  \u2022 Change a loss to profit or vice versa",
+    "  \u2022 Affect trend in earnings",
+    "All misstatements, regardless of size, should still be communicated to management"
+  ]
+}

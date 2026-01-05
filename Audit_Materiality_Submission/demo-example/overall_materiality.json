@@ -1,0 +1,63 @@
+{
+  "benchmark": {
+    "key": "pbt",
+    "name": "Profit Before Tax",
+    "value": 4500000
+  },
+  "percentage": {
+    "applied": 0.05,
+    "display": "5.0%",
+    "min": 0.03,
+    "max": 0.05
+  },
+  "materiality": {
+    "calculated": 225000.0,
+    "rounded": 225000,
+    "display": "PKR 225,000"
+  },
+  "rationale": [
+    "Profit Before Tax is appropriate for profit-oriented entity with stable operations per ISA 320.A8"
+  ],
+  "alternative_benchmarks": {
+    "revenue": {
+      "name": "Total Revenue",
+      "value": 45000000,
+      "percentage": 0.005,
+      "percentage_display": "0.5%",
+      "materiality": 225000.0,
+      "rounded_materiality": 225000,
+      "min_percentage": 0.005,
+      "max_percentage": 0.01
+    },
+    "assets": {
+      "name": "Total Assets",
+      "value": 33000000,
+      "percentage": 0.01,
+      "percentage_display": "1.0%",
+      "materiality": 330000.0,
+      "rounded_materiality": 330000,
+      "min_percentage": 0.01,
+      "max_percentage": 0.02
+    },
+    "gross_profit": {
+      "name": "Gross Profit",
+      "value": 150000,
+      "percentage": 0.015,
+      "percentage_display": "1.5%",
+      "materiality": 2250.0,
+      "rounded_materiality": 2200,
+      "min_percentage": 0.01,
+      "max_percentage": 0.02
+    },
+    "equity": {
+      "name": "Total Equity",
+      "value": 200000,
+      "percentage": 0.015,
+      "percentage_display": "1.5%",
+      "materiality": 3000.0,
+      "rounded_materiality": 3000,
+      "min_percentage": 0.01,
+      "max_percentage": 0.02
+    }
+  }
+}

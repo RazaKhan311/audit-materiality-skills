@@ -1,0 +1,32 @@
+{
+  "overall_materiality": 225000,
+  "performance_materiality": 146000,
+  "percentage": {
+    "applied": 0.65,
+    "display": "65%",
+    "min": 0.5,
+    "max": 0.85
+  },
+  "risk_assessment": {
+    "factors": [
+      {
+        "factor": "Weak control environment",
+        "adjustment": -0.1,
+        "reasoning": "Control deficiencies increase risk of undetected misstatements"
+      },
+      {
+        "factor": "Few minor prior period adjustments",
+        "adjustment": 0.0,
+        "reasoning": "Normal level of adjustments expected"
+      }
+    ],
+    "summary": "Risk-increasing factors (1): Weak control environment; Neutral factors (1): Few minor prior period adjustments"
+  },
+  "display": "PKR 146,000",
+  "isa_320_compliance": {
+    "paragraph": "ISA 320.11",
+    "requirement": "The auditor shall determine performance materiality for purposes of assessing the risks of material misstatement and determining the nature, timing and extent of further audit procedures.",
+    "paragraph_a12": "Planning the audit solely to detect individually material misstatements overlooks the fact that the aggregate of individually immaterial misstatements may cause the financial statements to be materially misstated.",
+    "paragraph_a13": "Performance materiality determination involves professional judgment and is affected by the auditor's understanding of the entity and expectations in relation to misstatements in the current period."
+  }
+}

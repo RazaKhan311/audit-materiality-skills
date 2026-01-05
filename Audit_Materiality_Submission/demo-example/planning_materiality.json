@@ -1,0 +1,10 @@
+{
+  "overall_materiality": 225000,
+  "planning_materiality": 225000.0,
+  "adjustment_factor": 1.0,
+  "equals_overall": true,
+  "rationale": [
+    "Weak control environment noted. This affects performance materiality rather than planning materiality per ISA 320.A13."
+  ],
+  "display": "PKR 225,000"
+}
